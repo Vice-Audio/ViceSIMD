@@ -1,5 +1,5 @@
 // Copyright (C) 2026 Vice Audio
-// SPDX-License-Identifier: AGPL-3.0-only
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 #include <viceaudio/simd/aligned_buffer.hpp>
 #include <viceaudio/simd/packet.hpp>
 #include <viceaudio/simd/vector_math.hpp>

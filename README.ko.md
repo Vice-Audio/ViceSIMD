@@ -35,4 +35,4 @@ ctest --test-dir build -C Release --output-on-failure
 ```
 
 Lamp 커밋 `ae28b61919969d4f989b54088d2add6f1de5236f`의 Vice Audio SIMD 구현에서 분리했습니다.
-라이선스는 [AGPL-3.0-only](LICENSE.md)입니다.
+이 리비전에는 [MITNC-1.0](LICENSE.md)을 적용합니다. 기존 `v0.1.0-rc.1` 배포본은 AGPL-3.0-only를 유지합니다.

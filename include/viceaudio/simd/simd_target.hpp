@@ -1,5 +1,5 @@
 // Copyright (C) 2026 Vice Audio
-// SPDX-License-Identifier: AGPL-3.0-only
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 #pragma once
 
 #if !defined(VICE_SIMD_FORCE_SCALAR) && (defined(_M_X64) || defined(__x86_64__) || defined(_M_IX86) || defined(__i386__))

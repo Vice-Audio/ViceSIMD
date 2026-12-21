@@ -39,7 +39,7 @@ On 2026-11-28, Vice Audio extracted four SIMD headers from Lamp commit
 changed the namespace from `viceaudio::dsp` to `viceaudio::simd`, renamed the
 `LAMP_SIMD_` preprocessor macros to use the `VICE_SIMD_` prefix, and added
 `VICE_SIMD_FORCE_SCALAR` to select the scalar path explicitly.
-Licensed under [AGPL-3.0-only](LICENSE.md).
+This revision is licensed under [MITNC-1.0](LICENSE.md). The earlier `v0.1.0-rc.1` release remains under AGPL-3.0-only.
 
 
 [Source notice / 변경 고지](NOTICE.md)
